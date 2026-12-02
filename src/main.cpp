@@ -3,8 +3,8 @@
 
 pros::Controller controller(pros::E_CONTROLLER_MASTER);
 
-pros::MotorGroup leftMotors({-11,-12,-13}, pros::MotorGearset::blue); // 1,2,3 not numbers yet, just filler numbers
-pros::MotorGroup rightMotors({1,2,3}, pros::MotorGearset::blue); // same as above
+pros::MotorGroup leftMotors({11,12,13}, pros::MotorGearset::blue); // 1,2,3 not numbers yet, just filler numbers
+pros::MotorGroup rightMotors({-1,-2,-3}, pros::MotorGearset::blue); // same as above
 pros::MotorGroup liftMotors({-20,10}, pros::MotorGearset::red); // same as above
 pros::adi:DigitalOut claw('A');
 /**
