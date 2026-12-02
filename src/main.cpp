@@ -84,8 +84,8 @@ void autonomous() {}
  */
 void opcontrol() {
 
-	bool clawOpen = false;
-	claw.set_value(false); // close claw
+	bool clawOpen = true;
+	claw.set_value(true); // close claw
 
 	while (true) {
 	
