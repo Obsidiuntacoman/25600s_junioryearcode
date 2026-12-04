@@ -111,6 +111,14 @@ void opcontrol() {
 				claw.set_value(true); // close claw
 			}
 		}
+		
+		if(controller.get_digital(pros::E_CONTROLLER_DIGITAL_B)){
+			leftMotors.set_brake_mode(pros::E_MOTOR_BRAKE_HOLD);
+			rightMotors.set_brake_mode(pros::E_MOTOR_BRAKE_HOLD);
+		}else{
+			leftMotors.set_brake_mode(pros::E_MOTOR_BRAKE_COAST);
+			rightMotors.set_brake_mode(pros::E_MOTOR_BRAKE_COAST);
+		}
 		pros::delay(20);                               // Run for 20 ms then update
 	}
 }
